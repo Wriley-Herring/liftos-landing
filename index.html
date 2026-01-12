@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- EDIT: Page Title & Meta -->
+    <title>LiftOS - Log Sets Fast, Even When the Gym is Chaos</title>
+    <meta name="description" content="The strength tracker built for gym reality. Log sets in under 3 seconds. Supersets, substitutions, offline mode. Join the beta waitlist.">
+
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="LiftOS - Speed-First Strength Tracker">
+    <meta property="og:description" content="Built for lifters who are tired of tracking friction. Log sets fast, even when equipment is taken or WiFi is dead.">
+    <meta property="og:url" content="https://yourdomain.com">
+    <meta property="og:image" content="https://yourdomain.com/assets/og-image.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LiftOS - Speed-First Strength Tracker">
+    <meta name="twitter:description" content="Built for lifters who are tired of tracking friction. Log sets fast, even when equipment is taken or WiFi is dead.">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://yourdomain.com">
+
+    <!-- Favicon placeholder -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Analytics (OPTIONAL - Uncomment to enable Plausible) -->
+    <!-- <script defer data-domain="yourdomain.com" src="https://plausible.io/js/script.js"></script> -->
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <!-- EDIT: Headline - swap between these two options -->
+                <h1 class="headline">Log sets fast—even when the gym is chaos.</h1>
+                <!-- <h1 class="headline">Stop fighting your workout tracker.</h1> -->
+
+                <!-- EDIT: Subhead -->
+                <p class="subhead">
+                    The strength tracker built for gym reality. Under 3 seconds per set.
+                    No WiFi needed. Supersets that don't suck.
+                </p>
+
+                <!-- Proof bullets -->
+                <ul class="proof-list">
+                    <li>
+                        <span class="icon">⚡</span>
+                        <span>Log a set in under 3 seconds</span>
+                    </li>
+                    <li>
+                        <span class="icon">🔄</span>
+                        <span>Swap exercises when equipment is taken—mid-workout</span>
+                    </li>
+                    <li>
+                        <span class="icon">📶</span>
+                        <span>Works offline (your gym's WiFi is lying anyway)</span>
+                    </li>
+                </ul>
+
+                <!-- Primary CTA Form -->
+                <div class="cta-form-wrapper">
+                    <form id="waitlist-form" class="waitlist-form">
+                        <div class="form-row">
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                placeholder="Your email"
+                                required
+                                aria-label="Email address"
+                                autocomplete="email"
+                            >
+                        </div>
+
+                        <div class="form-row form-row-half">
+                            <select id="current-tool" name="current-tool" aria-label="Current tracking method">
+                                <option value="">What do you use now?</option>
+                                <option value="app">Another workout app</option>
+                                <option value="spreadsheet">Spreadsheet (Sheets/Excel)</option>
+                                <option value="notes">Notes app</option>
+                                <option value="paper">Paper notebook</option>
+                                <option value="nothing">Nothing (I track in my head)</option>
+                            </select>
+
+                            <select id="training-style" name="training-style" aria-label="Training style">
+                                <option value="">Training style</option>
+                                <option value="hypertrophy">Hypertrophy</option>
+                                <option value="powerlifting">Powerlifting</option>
+                                <option value="crossfit">CrossFit/functional</option>
+                                <option value="general">General strength</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-row">
+                            <input
+                                type="text"
+                                id="frustration"
+                                name="frustration"
+                                placeholder="Biggest frustration with tracking (optional)"
+                                aria-label="Biggest frustration"
+                                maxlength="200"
+                            >
+                        </div>
+
+                        <button type="submit" class="cta-button" id="submit-btn">
+                            <span class="btn-text">Get Early Access</span>
+                            <span class="btn-loader" aria-hidden="true"></span>
+                        </button>
+
+                        <p class="form-note">
+                            Join the beta waitlist. No spam, just updates.
+                        </p>
+                    </form>
+
+                    <!-- Success/Error Messages -->
+                    <div id="form-success" class="form-message success-message" role="alert" aria-live="polite">
+                        <span class="icon">✓</span>
+                        <div>
+                            <strong>You're on the list.</strong>
+                            <p>We'll email you when beta spots open up.</p>
+                        </div>
+                    </div>
+
+                    <div id="form-error" class="form-message error-message" role="alert" aria-live="assertive">
+                        <span class="icon">⚠</span>
+                        <div>
+                            <strong>Something broke.</strong>
+                            <p>Try again or email us directly: <a href="mailto:hello@setfast.app">hello@setfast.app</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY THIS EXISTS -->
+    <section class="why-exists">
+        <div class="container">
+            <h2>Why this exists</h2>
+            <div class="why-content">
+                <p class="lead">
+                    Every tracker makes you choose: fast or flexible. Want to log supersets?
+                    Get ready to tap through five screens. Need to swap an exercise because
+                    someone's hogging the rack? Hope you like starting over.
+                </p>
+                <p>
+                    LiftOS is built by a lifter who got tired of fighting the tools. If you train
+                    hard 4+ times a week and you've ever rage-quit a tracker mid-session, this is for you.
+                </p>
+                <p>
+                    We're not trying to be everything. We're trying to be <strong>fast, offline,
+                    and actually good at supersets.</strong> That's it.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BUILT FOR GYM REALITY -->
+    <section class="gym-reality">
+        <div class="container">
+            <h2>Built for gym reality</h2>
+            <p class="section-intro">
+                Training doesn't happen in a vacuum. Equipment gets taken. WiFi dies.
+                Plans change. Your tracker should handle it.
+            </p>
+
+            <div class="reality-grid">
+                <div class="reality-card">
+                    <div class="card-icon">🏋️</div>
+                    <h3>Equipment taken</h3>
+                    <p>
+                        Swap exercises mid-workout without losing your place.
+                        Bench occupied? Switch to DB press in two taps.
+                    </p>
+                </div>
+
+                <div class="reality-card">
+                    <div class="card-icon">⏱️</div>
+                    <h3>Under 3 seconds per set</h3>
+                    <p>
+                        Reps and weight—done. No hunting through menus.
+                        No accidental clicks. Back to resting in under 3 seconds.
+                    </p>
+                </div>
+
+                <div class="reality-card">
+                    <div class="card-icon">📡</div>
+                    <h3>Offline-first</h3>
+                    <p>
+                        Track in basements, old gyms, airplane mode.
+                        Everything syncs when you're back online.
+                    </p>
+                </div>
+
+                <div class="reality-card">
+                    <div class="card-icon">🔗</div>
+                    <h3>Supersets don't suck</h3>
+                    <p>
+                        Actually log circuits, giant sets, and antagonist pairs
+                        the way you train them. Not as a workaround.
+                    </p>
+                </div>
+
+                <div class="reality-card">
+                    <div class="card-icon">✏️</div>
+                    <h3>Quick edits</h3>
+                    <p>
+                        Logged 225 but meant 235? Fix it instantly.
+                        No "are you sure?" dialogs. Just edit and move on.
+                    </p>
+                </div>
+
+                <div class="reality-card">
+                    <div class="card-icon">📊</div>
+                    <h3>Your data, your way</h3>
+                    <p>
+                        Export to CSV anytime. No premium gate.
+                        No "contact support." Just click and download.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOUNDER NOTE -->
+    <section class="founder-note">
+        <div class="container">
+            <div class="note-content">
+                <p class="note-label">From the builder</p>
+                <blockquote>
+                    <p>
+                        I've used Strong, Hevy, JEFIT, and spreadsheets. They all break at the same point:
+                        when the gym doesn't cooperate. I'd be two exercises into a superset and need to
+                        swap one. The app would fight me. I'd lose my flow. Eventually I stopped tracking.
+                    </p>
+                    <p>
+                        LiftOS is what I wanted to exist—something that works <em>with</em> the chaos,
+                        not against it. If you've got ideas on what gym reality means to you,
+                        I want to hear them.
+                    </p>
+                    <p class="note-signature">
+                        — Builder of LiftOS<br>
+                        <a href="mailto:hello@setfast.app">hello@setfast.app</a>
+                    </p>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW BETA WORKS -->
+    <section class="beta-info">
+        <div class="container">
+            <h2>How beta works</h2>
+
+            <div class="beta-grid">
+                <div class="beta-column">
+                    <h3>What you get</h3>
+                    <ul class="beta-list">
+                        <li>Early access before public launch</li>
+                        <li>Free beta period (at least 3 months)</li>
+                        <li>Direct line to give feedback and request features</li>
+                        <li>Your data carries over to launch</li>
+                        <li>Locked-in early supporter pricing (if we charge)</li>
+                    </ul>
+                </div>
+
+                <div class="beta-column">
+                    <h3>What we need from you</h3>
+                    <ul class="beta-list">
+                        <li>Real feedback—what works, what doesn't</li>
+                        <li>Tolerance for rough edges (it's a beta)</li>
+                        <li>Report bugs if you find them</li>
+                        <li>Optional: share your workflow so we can learn</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="beta-note">
+                Beta invites roll out in waves based on profile fit and signup order.
+                We'll email you a few days before your invite arrives.
+            </p>
+        </div>
+    </section>
+
+    <!-- CTA REPEAT -->
+    <section class="cta-repeat">
+        <div class="container">
+            <h2>Ready to stop fighting your tracker?</h2>
+            <p class="cta-repeat-intro">Join the waitlist. Beta invites start soon.</p>
+
+            <a href="#waitlist-form" class="cta-button-secondary">Get Early Access</a>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2>Questions</h2>
+
+            <div class="faq-list">
+                <!-- FAQ: Beginners -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="faq-question">Is this for beginners?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Yes, if you're serious about progression. LiftOS doesn't assume you know
+                            advanced techniques, but it's built for people who train consistently and
+                            care about tracking. If you're lifting 2-3+ times a week and want to
+                            see progress, you'll benefit.
+                        </p>
+                        <p>
+                            That said, our beta is targeting people who've <em>already</em> felt
+                            tracking friction—folks coming from other apps or spreadsheets who know
+                            what they want to fix.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ: Pricing -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="faq-question">Will it be free?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            We haven't finalized pricing. The beta is free (at least 3 months),
+                            and beta testers will get early supporter pricing if we charge.
+                        </p>
+                        <p>
+                            Core tracking features (log sets, view history, export data) will
+                            always be available at a fair price or free tier. We won't gate basic
+                            functionality like CSV export behind premium.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ: Platforms -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="faq-question">iOS or Android?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Launching on iOS first, Android shortly after. The beta will prioritize
+                            iOS users initially, but we're building with cross-platform in mind.
+                        </p>
+                        <p>
+                            If you're Android-only, still join the waitlist—we'll notify you when
+                            the Android beta is ready.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ: Import/Export -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="faq-question">Can I import/export data?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            <strong>Export:</strong> Yes, always. CSV export is a core feature,
+                            not a premium add-on. Your data, no gates.
+                        </p>
+                        <p>
+                            <strong>Import:</strong> We're building import support for common formats
+                            (Strong, Hevy, CSV) but it won't be ready for early beta. If you have a
+                            specific format you need, let us know when you sign up.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ: Offline -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="faq-question">Does it work offline?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Yes. Offline-first means you can track entire workouts with zero
+                            connectivity. Everything syncs automatically when you're back online.
+                        </p>
+                        <p>
+                            This isn't a "cache the last workout" hack—it's architected to work
+                            offline permanently if needed. Dead zones, basements, airplane mode:
+                            all fine.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ: Different -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="faq-question">How is this different from other trackers?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            Three things: <strong>speed, substitutions, and supersets.</strong>
+                        </p>
+                        <p>
+                            Most trackers optimize for features or social. We optimize for logging
+                            speed and handling mid-workout chaos. Swapping exercises, editing on the
+                            fly, and logging complex circuits are first-class features, not afterthoughts.
+                        </p>
+                        <p>
+                            We also don't do social feeds, form videos, or AI coaches. We do one
+                            thing: track strength training really well.
+                        </p>
+                    </div>
+                </details>
+
+                <!-- FAQ: Timeline -->
+                <details class="faq-item">
+                    <summary>
+                        <span class="faq-question">When do betas start?</span>
+                        <span class="faq-icon" aria-hidden="true">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>
+                            First wave invites go out in 4-6 weeks. We're limiting initial beta size
+                            to ~100 users so we can iterate quickly based on feedback.
+                        </p>
+                        <p>
+                            If you don't get the first wave, you'll get a follow-up invite within
+                            8-10 weeks. We'll email you a few days before your invite arrives.
+                        </p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <strong>LiftOS</strong>
+                    <p>Built for gym reality.</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="mailto:hello@setfast.app">Contact</a>
+                    <!-- Add social links when available -->
+                    <!-- <a href="https://twitter.com/yourhandle" target="_blank" rel="noopener">Twitter</a> -->
+                </div>
+            </div>
+
+            <div class="footer-legal">
+                <p>
+                    We collect your email to send beta invites and product updates.
+                    We don't sell your data. You can unsubscribe anytime.
+                </p>
+                <p class="footer-copyright">
+                    © 2026 LiftOS. Questions? <a href="mailto:hello@setfast.app">hello@setfast.app</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
